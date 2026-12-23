@@ -11,7 +11,6 @@ oportunidades os dados revelam? O eixo da análise é a cadeia **Preço → Desc
 | Arquivo | O que é |
 |---|---|
 | `powerbi/Amazon_Intelligence.pbix` | Dashboard final (5 páginas + dica e detalhe do produto) |
-| `powerbi/Amazon_Intelligence_pbip.zip` | O mesmo painel em formato de projeto do Power BI (modelo em TMDL e páginas em JSON) |
 | `notebooks/01` a `05` | Qualidade, preparação, análise exploratória, Customer Insights e insights de negócio |
 | `docs/roteiro_video.md` | Roteiro do vídeo executivo (até 7 minutos) |
 
@@ -55,7 +54,7 @@ oportunidades os dados revelam? O eixo da análise é a cadeia **Preço → Desc
 data/raw/            base original do Kaggle
 data/processed/      saídas dos notebooks, fonte do Power BI
 notebooks/           01 a 05
-powerbi/             .pbix e projeto .pbip (em .zip)
+powerbi/             dashboard (.pbix)
 docs/                roteiro do vídeo
 ```
 
