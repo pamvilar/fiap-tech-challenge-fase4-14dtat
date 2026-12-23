@@ -1,0 +1,5 @@
+﻿Variável X,Variável Y,Pearson,Spearman
+discount_percentage,rating,-0.16224281402490862,-0.1499934962711199
+discount_percentage,rating_count,0.00344401622463694,-0.13216192460988718
+discounted_price,rating,0.12726740270053166,0.07695435720479232
+rating_count,rating,0.09755024895389026,0.19325398014900733
