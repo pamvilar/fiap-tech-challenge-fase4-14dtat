@@ -1,0 +1,9 @@
+﻿.venv/
+__pycache__/
+.ipynb_checkpoints/
+.env
+
+# Power BI: caches locais e cópia do arquivo original
+**/.pbi/localSettings.json
+**/.pbi/cache.abf
+powerbi/*_original.pbix
